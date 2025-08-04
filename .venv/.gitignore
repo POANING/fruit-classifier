@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.so
+
+# Virtual environment
+venv/
+
+# Data files
+*.dat
+*.dll
+*.h5
+
